@@ -1,0 +1,11 @@
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-F_Cu.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-B_Cu.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-F_Paste.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-B_Paste.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-F_Silkscreen.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-B_Silkscreen.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-F_Mask.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-B_Mask.pdf'.
+Plotted to 'C:\Users\ASUS\Documents\skool\Skool Works\Third year\jj\Prelim Project BREEZE\Tempboard\breeze\temp\temp-Edge_Cuts.pdf'.
+Info: Done.
+Info: Done.
